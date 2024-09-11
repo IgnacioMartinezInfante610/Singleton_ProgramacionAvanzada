@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -12,7 +13,7 @@ public class GameManager : MonoBehaviour
         // Check if the player has won
         if (playerPoints >= pointsToWin)
         {
-            // Play victory sound and maybe load a new scene
+            // Play victory sound and maybe load a new sce
             SoundManager.instance.PlaySound("explosion");
             Debug.Log("Level Complete!");
         }
@@ -22,5 +23,6 @@ public class GameManager : MonoBehaviour
     public void AddPoints(int points)
     {
         playerPoints += points;
+        Debug.Log(playerPoints);
     }
 }
